@@ -1,0 +1,6 @@
+{
+  "name": "SocialFlow AI",
+  "description": "Elite AI-powered social media post generator and scheduler with offline channel mirroring and performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
